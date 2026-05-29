@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Forte, Futuro Sustentável</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div class="hero">
+      <h1>Agro Forte, Futuro Sustentável</h1>
+      <p>Tecnologia, produtividade e sustentabilidade caminhando juntas para fortalecer o agro brasileiro e preservar o amanhã.</p>
+      <button class="btn" id="scrollBtn">Saiba Mais</button>
+    </div>
+  </header>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="sobre">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="Campo sustentável">
+      <div>
+        <h2>O Futuro do Agro</h2>
+        <p>O Agro Forte acredita em uma produção agrícola moderna, eficiente e sustentável. Nosso compromisso é unir inovação, respeito ao meio ambiente e crescimento econômico no campo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILARES -->
+  <section>
+    <h2 class="section-title">Nossos Pilares</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🌱 Sustentabilidade</h3>
+        <p>Produção consciente com preservação ambiental e uso inteligente dos recursos naturais.</p>
+      </div>
+      <div class="card">
+        <h3>🚜 Tecnologia</h3>
+        <p>Soluções modernas para aumentar produtividade e eficiência no campo.</p>
+      </div>
+      <div class="card">
+        <h3>📈 Crescimento</h3>
+        <p>Desenvolvimento econômico sustentável para produtores e comunidades rurais.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Agro Forte - Futuro Sustentável | Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+  
